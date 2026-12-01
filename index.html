@@ -245,7 +245,7 @@ function tilt(){if($("#home").hidden)return;const r=lap.getBoundingClientRect();
  scr.style.filter=`brightness(${.3+.7*rng(p,.3,.7)})`;floor.style.opacity=rng(p,.35,.8)}
 addEventListener("scroll",()=>requestAnimationFrame(tilt),{passive:true});addEventListener("resize",tilt);
 const esc=x=>String(x==null?"":x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const okImg=u=>/^\/_blob\/[A-Za-z0-9_-]{16,64}$/.test(u||""),okLink=u=>/^https:\/\//.test(u||"");
+const okImg=u=>/^\/?media\/[\w.()%\- ]+$/.test(u||""),okLink=u=>/^https:\/\//.test(u||"");
 const pubP=()=>SITE.projects.filter(p=>p.published),pubR=()=>SITE.reviews.filter(r=>r.published).sort((x,y)=>(y.featured?1:0)-(x.featured?1:0));
 const pcard=p=>`<article class="proj glass" tabindex="0" role="button" data-id="${esc(p.id)}" aria-label="Open ${esc(p.title)}">${okImg(p.img)?`<img src="${esc(p.img)}" alt="${esc(p.alt)}" loading="lazy">`:okImg(p.video)?`<video src="${esc(p.video)}#t=0.1" preload="metadata" muted playsinline aria-hidden="true"></video>`:'<div class="ph"></div>'}<div class="pi"><span class="muted">${esc(p.cat)}${okImg(p.video)?" · Video":""}</span><h3>${esc(p.title)}</h3><p class="muted">${esc(p.client)}</p></div></article>`;
 const rcard=r=>`<figure class="rev glass">${r.featured?'<div class="ft">Featured</div>':""}<blockquote>${esc(r.text)}</blockquote><figcaption><b>${esc(r.name)}</b>${r.company?", "+esc(r.company):""}<br><span class="muted">${esc(r.service)}${r.date?" · "+esc(r.date):""}</span></figcaption></figure>`;
