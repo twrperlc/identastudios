@@ -1,16 +1,4 @@
 {
-  "projects": [
-    {
-      "title": "Test project",
-      "client": "Test",
-      "cat": "Graphic Design",
-      "desc": "Testing the Work page.",
-      "img": "media/test.png",
-      "alt": "Test image",
-      "video": "",
-      "link": "",
-      "published": true
-    }
-  ],
+  "projects": [],
   "reviews": []
 }
