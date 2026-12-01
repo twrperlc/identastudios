@@ -270,7 +270,8 @@ document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.classList&&
 addEventListener("scroll",()=>document.documentElement.style.setProperty("--sy",scrollY),{passive:true});
 renderAll();
 
-const titles={home:"Identa Studios",services:"Services",work:"Work",reviews:"Reviews",contact:"Contact Us",privacy:"Privacy Policy",terms:"Terms",cookies:"Cookie Policy"};
+fetch("content.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=>{if(!d)return;if(Array.isArray(d.projects))SITE.projects=d.projects.map((p,i)=>({...p,id:"p"+i}));if(Array.isArray(d.reviews))SITE.reviews=d.reviews;renderAll()}).catch(()=>{});
+ const titles={home:"Identa Studios",services:"Services",work:"Work",reviews:"Reviews",contact:"Contact Us",privacy:"Privacy Policy",terms:"Terms",cookies:"Cookie Policy"};
 function bead(){const a=$('#nav a[aria-current=page]'),b=$("#bead"),m=$("#beam");
  if(!a){b.style.opacity=m.style.opacity=0;bead.l=null;return}
  b.style.opacity=m.style.opacity=1;b.style.left=a.offsetLeft+"px";b.style.width=a.offsetWidth+"px";
