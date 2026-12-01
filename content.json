@@ -5,7 +5,7 @@
       "category": "Video Editing",
       "description": "Advertisement video for Baseline Graphics.",
       "type": "video",
-      "src": "media/baseline-promo-sfx.mp4",
+      "src": "baseline-promo-sfx.mp4",
       "published": true
     },
     {
@@ -13,7 +13,7 @@
       "category": "Video Editing",
       "description": "Showing multiple logos for the brand OFFHOURS.",
       "type": "video",
-      "src": "media/offhours_intro.mp4",
+      "src": "offhours_intro.mp4",
       "published": true
     },
     {
@@ -21,7 +21,7 @@
       "category": "Video Editing",
       "description": "Promotion for Identa Studios.",
       "type": "video",
-      "src": "media/identa-promo.mp4",
+      "src": "identa-promo.mp4",
       "published": true
     },
     {
@@ -29,7 +29,7 @@
       "category": "Video Editing",
       "description": "Advertisement for Identa Studios.",
       "type": "video",
-      "src": "media/explaineridenta.mp4",
+      "src": "explaineridenta.mp4",
       "published": true
     }
   ],
