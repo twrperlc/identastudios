@@ -27,6 +27,15 @@
       "desc": "Advertisement for Identa Studios.",
       "video": "media/explaineridenta.mp4",
       "published": true
+    },
+    {
+      "title": "Cybertruck Website Remake",
+      "cat": "Websites",
+      "desc": "A concept remake of a Cybertruck vehicle website, built as a front-end design practice project. Not affiliated with or endorsed by Tesla.",
+      "img": "media/teslaremakeproject.png",
+      "alt": "Screenshot of the Cybertruck website remake",
+      "link": "https://cybertrucksite.vercel.app",
+      "published": true
     }
   ],
   "reviews": []
