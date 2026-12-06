@@ -36,6 +36,15 @@
       "alt": "Screenshot of the Cybertruck website remake",
       "link": "https://cybertrucksite.vercel.app",
       "published": true
+    },
+    {
+      "title": "Air Jordan Website Remake",
+      "cat": "Websites",
+      "desc": "A concept remake of an Air Jordan sneaker website, built as a front-end design practice project. Not affiliated with or endorsed by Nike or Jordan Brand.",
+      "img": "media/nikeremakeproject.png",
+      "alt": "Screenshot of the Air Jordan website remake",
+      "link": "https://nike-remake-alpha.vercel.app",
+      "published": true
     }
   ],
   "reviews": []
