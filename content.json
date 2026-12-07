@@ -56,6 +56,24 @@
       "published": true
     },
     {
+      "title": "Spider-Man Wallpaper Website",
+      "cat": "Websites",
+      "desc": "A Spider-Man wallpaper and desk setup page in a black, red and white comic style, built for Spidey Desk. Not affiliated with or endorsed by Marvel.",
+      "img": "media/spideywebsiteproject.png",
+      "alt": "Screenshot of the Spidey Desk Spider-Man wallpaper website",
+      "link": "https://spidey-desk-six.vercel.app",
+      "published": true
+    },
+    {
+      "title": "PlayStation 5 Website Remake",
+      "cat": "Websites",
+      "desc": "Concept 3D remake of the PlayStation DualSense controller page — scroll and the controller turns while each feature explains itself. Not affiliated with or endorsed by Sony Interactive Entertainment.",
+      "img": "media/ps5remakeproject.png",
+      "alt": "Screenshot of the PlayStation 5 DualSense website remake",
+      "link": "https://ps5-site-gj7hq7acl-immirra.vercel.app",
+      "published": true
+    },
+    {
       "title": "Social Media Package Poster",
       "cat": "Graphic Design",
       "desc": "Promo poster for the $1/day social media package.",
