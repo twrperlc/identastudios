@@ -62,6 +62,46 @@
       "img": "media/1daysocialmediaposter.png",
       "alt": "Identa Studios $1/day social media package poster",
       "published": true
+    },
+    {
+      "title": "Nike Poster",
+      "cat": "Graphic Design",
+      "desc": "Concept poster design for Nike Air Jordan 1.",
+      "img": "media/nikeposter.png",
+      "alt": "Nike Air Jordan 1 concept poster",
+      "published": true
+    },
+    {
+      "title": "McDonald's Poster",
+      "cat": "Graphic Design",
+      "desc": "Concept poster design for McDonald's fries.",
+      "img": "media/mcdonaldsposter.jpg",
+      "alt": "McDonald's fries concept poster",
+      "published": true
+    },
+    {
+      "title": "PlayStation Poster",
+      "cat": "Graphic Design",
+      "desc": "Concept poster design for the PlayStation DualSense controller.",
+      "img": "media/playstationposter.jpg",
+      "alt": "PlayStation DualSense concept poster",
+      "published": true
+    },
+    {
+      "title": "LEGO Poster",
+      "cat": "Graphic Design",
+      "desc": "Concept poster design for LEGO.",
+      "img": "media/legoposter.jpg",
+      "alt": "LEGO concept poster",
+      "published": true
+    },
+    {
+      "title": "Red Bull Poster",
+      "cat": "Graphic Design",
+      "desc": "Concept poster design for Red Bull.",
+      "img": "media/redbullposter.jpg",
+      "alt": "Red Bull concept poster",
+      "published": true
     }
   ],
   "reviews": []
