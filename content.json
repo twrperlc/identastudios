@@ -45,6 +45,15 @@
       "alt": "Screenshot of the Air Jordan website remake",
       "link": "https://nike-remake-alpha.vercel.app",
       "published": true
+    },
+    {
+      "title": "AirPods Website Remake",
+      "cat": "Websites",
+      "desc": "A concept remake of an AirPods Pro website, built as a front-end design practice project. Not affiliated with or endorsed by Apple.",
+      "img": "media/airpodsremakeproject.png",
+      "alt": "Screenshot of the AirPods website remake",
+      "link": "https://airpods-site.vercel.app",
+      "published": true
     }
   ],
   "reviews": []
