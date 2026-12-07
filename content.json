@@ -49,10 +49,18 @@
     {
       "title": "AirPods Website Remake",
       "cat": "Websites",
-      "desc": "A concept remake of an AirPods Pro website, built as a front-end design practice project. Not affiliated with or endorsed by Apple.",
+      "desc": "Concept 3D remake of Apple's AirPods Pro page.",
       "img": "media/airpodsremakeproject.png",
       "alt": "Screenshot of the AirPods website remake",
       "link": "https://airpods-site.vercel.app",
+      "published": true
+    },
+    {
+      "title": "Social Media Package Poster",
+      "cat": "Graphics",
+      "desc": "Promo poster for the $1/day social media package.",
+      "img": "media/1daysocialmediaposter.png",
+      "alt": "Identa Studios $1/day social media package poster",
       "published": true
     }
   ],
