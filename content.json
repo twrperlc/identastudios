@@ -125,7 +125,7 @@
       "title": "Look Ahead Poster",
       "cat": "Graphic Design",
       "desc": "Motivational poster design — look ahead. Eyes on your own road.",
-      "img": "media/LookAhead_1x.png",
+      "img": "media/LookAhead@1x.png",
       "alt": "Look Ahead motivational poster with an orange visor graphic",
       "published": true
     },
@@ -133,7 +133,7 @@
       "title": "One Side Poster",
       "cat": "Graphic Design",
       "desc": "Motivational poster design — you only see one side. Be gentle anyway.",
-      "img": "media/OneSide_1x.png",
+      "img": "media/OneSide@1x.png",
       "alt": "One Side motivational poster with a profile silhouette",
       "published": true
     },
@@ -141,7 +141,7 @@
       "title": "Begin Again Poster",
       "cat": "Graphic Design",
       "desc": "Motivational poster design — begin again. Round two starts wiser.",
-      "img": "media/BeginAgain_1x.png",
+      "img": "media/BeginAgain@1x.png",
       "alt": "Begin Again motivational poster with an infinity loop graphic",
       "published": true
     },
@@ -149,7 +149,7 @@
       "title": "Becoming Poster",
       "cat": "Graphic Design",
       "desc": "Motivational poster design — becoming. Let it melt. Keep going.",
-      "img": "media/Main.jpg",
+      "img": "media/Main.png",
       "alt": "Becoming motivational poster with melting gradient typography",
       "published": true
     }
