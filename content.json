@@ -168,6 +168,7 @@
   "reviews": [
     {
       "name": "Quolaft",
+      "rating": 5,
       "text": "Quick work, excellent communication.",
       "service": "Google review",
       "date": "December 2026",
@@ -175,6 +176,7 @@
     },
     {
       "name": "Ali",
+      "rating": 5,
       "text": "na",
       "service": "Google review",
       "date": "December 2026",
