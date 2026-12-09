@@ -165,5 +165,20 @@
       "published": true
     }
   ],
-  "reviews": []
+  "reviews": [
+    {
+      "name": "Quolaft",
+      "text": "Quick work, excellent communication.",
+      "service": "Google review",
+      "date": "December 2026",
+      "published": true
+    },
+    {
+      "name": "Ali",
+      "text": "na",
+      "service": "Google review",
+      "date": "December 2026",
+      "published": true
+    }
+  ]
 }
