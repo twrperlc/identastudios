@@ -1,6 +1,15 @@
 {
   "projects": [
     {
+      "title": "Immirra Migration Services Social Media Page",
+      "cat": "Social Media",
+      "desc": "Social media management for Immirra Migration Services, a Canadian immigration services brand. We helped grow their Instagram following by 250+ followers.",
+      "img": "media/immirramigrationproject.png",
+      "alt": "Instagram profile of Immirra Migration Services (@immirramigration)",
+      "link": "https://www.instagram.com/immirramigration/",
+      "published": true
+    },
+    {
       "title": "Baseline Advertisement Video",
       "cat": "Video Editing",
       "desc": "Advertisement video for Baseline Graphics.",
