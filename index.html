@@ -58,8 +58,8 @@ footer nav{all:unset;display:flex;gap:18px;flex-wrap:wrap}footer a{text-decorati
 .navwrap{position:sticky;top:-40px;z-index:20;display:flex;justify-content:center;padding:calc(84px + env(safe-area-inset-top,0px)) 12px 16px;margin-top:calc(-1*env(safe-area-inset-top,0px));pointer-events:none}
 #nav{position:relative;display:flex;gap:2px;padding:6px;border-radius:999px;pointer-events:auto;background:rgba(14,14,16,.6);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 12px 40px rgba(0,0,0,.55)}
 #nav a{position:relative;z-index:2;display:flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;text-decoration:none;font:500 .92rem Outfit,sans-serif;color:var(--st);transition:color .3s}
-#nav a svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .4s}
-#nav a:hover{color:var(--pl)}#nav a[aria-current=page]{color:var(--wh)}#nav a[aria-current=page] svg{transform:scale(1.12)}
+#nav a svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transform:none!important;animation:none!important}
+#nav a:hover{color:var(--pl)}#nav a[aria-current=page]{color:var(--wh)}#nav a[aria-current=page] svg{transform:none}
 .bead{position:absolute;z-index:1;top:6px;bottom:6px;left:0;width:0;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.04));border:1px solid rgba(192,192,192,.5);box-shadow:0 0 22px rgba(192,192,192,.16),inset 0 1px 0 rgba(255,255,255,.35);transition:left .5s cubic-bezier(.3,1.25,.4,1),width .4s cubic-bezier(.3,1.25,.4,1),opacity .3s}
 .beam{position:absolute;z-index:0;bottom:100%;left:var(--bx,0);width:120px;height:130px;margin-bottom:-6px;transform:translateX(-50%);pointer-events:none;background:linear-gradient(to bottom,transparent,rgba(255,255,255,.1) 45%,rgba(255,255,255,.38));-webkit-mask-image:linear-gradient(to right,transparent,#000 32%,#000 68%,transparent);mask-image:linear-gradient(to right,transparent,#000 32%,#000 68%,transparent);filter:blur(4px);transition:left .5s cubic-bezier(.3,1.25,.4,1),opacity .3s}
 .beam.zap{animation:zap .85s ease both}
@@ -113,10 +113,9 @@ footer nav{all:unset;display:flex;gap:18px;flex-wrap:wrap}footer a{text-decorati
 .btn,.gs{--mx:50%;--my:50%;isolation:isolate}.btn{position:relative}
 .btn::before,.gs::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(circle 90px at var(--mx) var(--my),rgba(255,255,255,.22),transparent 70%),radial-gradient(circle,rgba(255,255,255,.85) 1px,transparent 1.5px) 0 0/6px 6px;-webkit-mask-image:radial-gradient(circle 85px at var(--mx) var(--my),#000,transparent 75%);mask-image:radial-gradient(circle 85px at var(--mx) var(--my),#000,transparent 75%)}
 .btn.solid::before,.gs::before{background:radial-gradient(circle 90px at var(--mx) var(--my),rgba(9,9,11,.12),transparent 70%),radial-gradient(circle,rgba(9,9,11,.6) 1px,transparent 1.5px) 0 0/6px 6px}
-.btn::after,.gs::after{content:"";position:absolute;inset:-38px;z-index:-1;pointer-events:none;opacity:0;transition:opacity .35s;--sk:rgba(192,192,192,.6);background:linear-gradient(90deg,transparent,var(--sk) 22%,var(--sk) 78%,transparent) left 0 top 38px/100% 1px no-repeat,linear-gradient(90deg,transparent,var(--sk) 22%,var(--sk) 78%,transparent) left 0 bottom 38px/100% 1px no-repeat,linear-gradient(180deg,transparent,var(--sk) 22%,var(--sk) 78%,transparent) left 38px top 0/1px 100% no-repeat,linear-gradient(180deg,transparent,var(--sk) 22%,var(--sk) 78%,transparent) right 38px top 0/1px 100% no-repeat}
-.btn:hover::before,.btn:focus-visible::before,.gs:hover::before,.gs:focus-visible::before,.btn:hover::after,.btn:focus-visible::after,.gs:hover::after,.gs:focus-visible::after{opacity:1}
+.btn:hover::before,.btn:focus-visible::before,.gs:hover::before,.gs:focus-visible::before{opacity:1}
 .btn:not(.solid):hover{border-color:#fff;box-shadow:0 0 22px rgba(255,255,255,.14)}
-.btn.dis::before,.btn.dis::after{display:none}}
+.btn.dis::before{display:none}}
 
 
 .gs{position:fixed;z-index:30;right:max(20px,env(safe-area-inset-right,0px));top:calc(env(safe-area-inset-top,0px) + max(52px,calc(92px - var(--sy,0)*1px)));display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 22px;border-radius:999px;background:#fff;color:var(--obs);font:500 .95rem Outfit,sans-serif;text-decoration:none;box-shadow:0 0 0 1px rgba(255,255,255,.7),0 8px 30px rgba(255,255,255,.12),0 0 28px rgba(192,192,192,.22);transition:background .25s,transform .25s,box-shadow .25s}
@@ -256,45 +255,36 @@ body>*{position:relative;z-index:1}
 .rv3{opacity:0;transform:perspective(1100px) translateY(56px) rotateX(10deg) scale(.98);
  transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
 .rv3.in{opacity:1;transform:perspective(1100px) translateY(0) rotateX(0) scale(1)}
-.spark3d{display:inline-block;animation:spin3d 7s linear infinite;transform-style:preserve-3d}
-@keyframes spin3d{from{transform:rotateY(0) rotateX(12deg)}to{transform:rotateY(360deg) rotateX(12deg)}}
-.lap{filter:drop-shadow(0 50px 70px rgba(0,0,0,.65))}
+.spark3d{display:inline-block;animation:none!important;transform:none!important}
+.lap{filter:drop-shadow(0 50px 70px rgba(0,0,0,.65));opacity:1!important;transform:none!important}
+.lap.rv3{opacity:1!important;transform:none!important}
 .marq{overflow:hidden;white-space:nowrap;border-block:1px solid rgba(255,255,255,.14);padding:14px 0;margin:8px 0}
 .marq div{display:inline-block;animation:marq 26s linear infinite;font:500 .95rem Outfit,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#C0C0C0}
 @keyframes marq{to{transform:translateX(-50%)}}
 .btn{will-change:transform}
 #sttpop{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:20px;
- background:linear-gradient(160deg,rgba(0,0,0,.88),rgba(60,60,60,.55) 55%,rgba(0,0,0,.9));
- backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);animation:popin .5s ease both}
+ background:rgba(0,0,0,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 #sttpop[hidden]{display:none}
 @keyframes popin{from{opacity:0}to{opacity:1}}
-.popbox{width:min(920px,100%);text-align:center;perspective:1200px}
-.popbox h2{font-size:clamp(2rem,6vw,4rem);margin-bottom:10px}
-.popbox>p{color:#C0C0C0;margin-bottom:28px}
-.popgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-@media(max-width:640px){.popgrid{grid-template-columns:1fr}}
-.popcard{display:block;text-align:left;text-decoration:none;color:#fff;padding:34px 30px;border-radius:26px;cursor:pointer;
- background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.05));
+.popbox{position:relative;width:min(420px,92vw);text-align:left;padding:34px 30px 30px;border-radius:26px;color:#fff;
+ background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.05)),rgba(10,10,12,.92);
  border:1px solid rgba(255,255,255,.32);backdrop-filter:blur(22px) saturate(1.4);-webkit-backdrop-filter:blur(22px) saturate(1.4);
- box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 30px 80px rgba(0,0,0,.55);transform-style:preserve-3d;transition:transform .35s ease,border-color .3s}
-.popcard:hover{border-color:#fff}
-.popcard .tag{display:inline-block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:5px 12px;margin-bottom:18px}
-.popcard h3{font-size:clamp(1.7rem,4vw,2.5rem);margin-bottom:12px}
-.popcard p{color:#D8D8D8}.popcard .go{display:inline-block;margin-top:22px;font-weight:600}
-#popx{position:absolute;top:18px;right:22px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.35);
- background:rgba(255,255,255,.08);color:#fff;font-size:20px;cursor:pointer;backdrop-filter:blur(10px)}
-@media(prefers-reduced-motion:reduce){.marq div,.spark3d{animation:none}.rv3{opacity:1;transform:none;transition:none}.glass::after{display:none}}
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 30px 80px rgba(0,0,0,.6);animation:popcard .45s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes popcard{from{transform:translateY(24px) scale(.96)}to{transform:none}}
+.popbox .tag{display:inline-block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:5px 12px;margin-bottom:16px}
+.popbox h2{font-size:clamp(1.7rem,6vw,2.3rem);margin-bottom:10px}
+.popbox p{color:#D8D8D8;line-height:1.55;margin-bottom:24px}
+.popbox .go{display:inline-block;padding:13px 26px;border-radius:999px;background:#fff;color:#09090B;text-decoration:none;font:600 .95rem Outfit,sans-serif}
+#popx{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.35);
+ background:rgba(255,255,255,.08);color:#fff;font-size:18px;line-height:1;cursor:pointer;backdrop-filter:blur(10px)}
+body.pop-lock{overflow:hidden!important}
+@media(prefers-reduced-motion:reduce){.marq div{animation:none}.rv3{opacity:1;transform:none;transition:none}.glass::after{display:none}}
 </style>
 </head>
 <body>
 <div id="gridfx" aria-hidden="true"></div><div id="gridglow" aria-hidden="true"></div>
-<div id="sttpop" role="dialog" aria-modal="true" aria-label="Choose StopTheThumb or Identa Services">
-<button id="popx" aria-label="Close">&times;</button>
-<div class="popbox"><h2>What are you here for?</h2><p>Pick one. You can always come back.</p>
-<div class="popgrid">
-<a class="popcard tilt" href="https://stopthethumb.identastudios.com"><span class="tag">The App</span><h3>StopTheThumb</h3><p>AI reads your Instagram, TikTok and YouTube and tells you what to post next. Try 30 days free.</p><span class="go">Try 30 days free &rarr;</span></a>
-<button class="popcard tilt" id="popservices" type="button"><span class="tag">The Studio</span><h3>Identa Services</h3><p>Websites, social media, graphic design and video editing, done for you by Identa Studios.</p><span class="go">Enter the site &rarr;</span></button>
-</div></div></div>
+<div id="sttpop" role="dialog" aria-modal="true" aria-label="Check out the StopTheThumb app" hidden>
+<div class="popbox"><button id="popx" aria-label="Close">&times;</button><span class="tag">The App</span><h2>Check out StopTheThumb</h2><p>AI reads your Instagram, TikTok and YouTube and tells you what to post next. Try 30 days free.</p><a class="go" href="https://stopthethumb.identastudios.com">Try 30 days free &rarr;</a></div></div>
 
 <a class="gs" href="#contact">Get Started<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <header class="navwrap"><nav id="nav" aria-label="Primary"><i class="beam" id="beam" aria-hidden="true"></i><i class="glowb" aria-hidden="true"></i><span class="bead" id="bead" aria-hidden="true"></span>
@@ -407,7 +397,7 @@ function tilt(){if($("#home").hidden)return;const r=lap.getBoundingClientRect();
  const o=rng(p,.12,.68),c=rng(p,0,.8),z=rng(p,0,.9);
  lid.style.transform=`translateY(-4px) translateZ(calc(var(--d) / -2)) rotateX(${-90+105*o}deg)`;
  rig.style.transform=`rotateX(${-64+57*c}deg) scale(${1.45-.57*z})`;
- scr.style.filter=`brightness(${.3+.7*rng(p,.3,.7)})`;floor.style.opacity=rng(p,.35,.8)}
+ scr.style.filter=`brightness(${.85+.15*rng(p,.3,.7)})`;floor.style.opacity=rng(p,.35,.8)}
 addEventListener("scroll",()=>requestAnimationFrame(tilt),{passive:true});addEventListener("resize",tilt);
 const esc=x=>String(x==null?"":x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const okImg=u=>/^\/?media\/[\w.()%@\- ]+$/.test(u||""),okLink=u=>/^https:\/\//.test(u||"");
@@ -495,11 +485,13 @@ document.addEventListener("pointermove",e=>{const b=e.target.closest&&e.target.c
 (function(){
 var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 var pop=document.getElementById('sttpop');
-try{if(localStorage.getItem('stt_bought')==='1')pop.hidden=true;}catch(e){}
-function closePop(){pop.hidden=true;}
+var popY=0;
+function blockScroll(e){e.preventDefault();}
+function openPop(){if(!pop.hidden)return;popY=scrollY;pop.hidden=false;document.body.classList.add('pop-lock');document.documentElement.style.overflow='hidden';addEventListener('wheel',blockScroll,{passive:false});addEventListener('touchmove',blockScroll,{passive:false});var x=document.getElementById('popx');if(x)x.focus({preventScroll:true});}
+function closePop(){if(pop.hidden)return;pop.hidden=true;document.body.classList.remove('pop-lock');document.documentElement.style.overflow='';removeEventListener('wheel',blockScroll);removeEventListener('touchmove',blockScroll);scrollTo(0,popY);}
 document.getElementById('popx').addEventListener('click',closePop);
-document.getElementById('popservices').addEventListener('click',closePop);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closePop()});
+try{if(localStorage.getItem('stt_bought')!=='1')setTimeout(openPop,5000);}catch(e){setTimeout(openPop,5000);}
 /* grid hover spotlight */
 addEventListener('pointermove',e=>{
  document.documentElement.style.setProperty('--gx',e.clientX+'px');
@@ -515,7 +507,7 @@ cards.forEach(c=>{c.classList.add('tilt');
  c.addEventListener('pointerleave',()=>{c.style.transform='';});
 });
 /* scroll 3d rises, replay on scroll back */
-var secs=document.querySelectorAll('section,.page .wrap>*');
+var secs=document.querySelectorAll('section:not(.lap),.page .wrap>*');
 secs.forEach(el=>el.classList.add('rv3'));
 if(reduce||!('IntersectionObserver'in window)){secs.forEach(el=>el.classList.add('in'));}
 else{var io=new IntersectionObserver(es=>es.forEach(en=>{
@@ -541,8 +533,7 @@ if(h&&!document.querySelector('.marq')){
  var t='Identify Your Brand &nbsp;&middot;&nbsp; Websites &nbsp;&middot;&nbsp; Social Media &nbsp;&middot;&nbsp; Graphic Design &nbsp;&middot;&nbsp; Video Editing &nbsp;&middot;&nbsp; Toronto / GTA &nbsp;&middot;&nbsp; ';
  m.innerHTML='<div>'+t+t+'</div>';h.after(m);
 }
-/* rotating spark on logo marks if present */
-document.querySelectorAll('nav svg,.navwrap svg').forEach(el=>el.classList.add('spark3d'));
+/* nav icons static, no rotation */
 })();
 </script>
 </body>
